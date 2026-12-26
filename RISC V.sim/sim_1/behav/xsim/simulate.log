@@ -1,0 +1,30 @@
+Time resolution is 1 ps
+INSTRUCTION MEMORY INITIALIZED
+Time=0 | Reset=1 | PC=xxxxxxxx | Instruction=xxxxxxxx
+Time=10000 | Reset=1 | PC=00000000 | Instruction=00940333
+Time=105000 | Reset=0 | PC=00000000 | Instruction=00940333
+Time=110000 | Reset=0 | PC=00000004 | Instruction=400100b3
+Time=130000 | Reset=0 | PC=00000008 | Instruction=00209133
+Time=150000 | Reset=0 | PC=0000000c | Instruction=00c54ab3
+Time=170000 | Reset=0 | PC=00000010 | Instruction=00c55ab3
+Time=190000 | Reset=0 | PC=00000014 | Instruction=01bd5f33
+Time=210000 | Reset=0 | PC=00000018 | Instruction=00d67fb3
+Time=230000 | Reset=0 | PC=0000001c | Instruction=00f778b3
+Time=250000 | Reset=0 | PC=00000020 | Instruction=00a08513
+Time=270000 | Reset=0 | PC=00000024 | Instruction=00419313
+Time=290000 | Reset=0 | PC=00000028 | Instruction=0032c393
+Time=310000 | Reset=0 | PC=0000002c | Instruction=00a12093
+Time=330000 | Reset=0 | PC=00000030 | Instruction=00315093
+Time=350000 | Reset=0 | PC=00000034 | Instruction=00f16093
+Time=370000 | Reset=0 | PC=00000038 | Instruction=00f17093
+Time=390000 | Reset=0 | PC=0000003c | Instruction=00432283
+Time=410000 | Reset=0 | PC=00000040 | Instruction=00732223
+Time=430000 | Reset=0 | PC=00000044 | Instruction=00000263
+Time=450000 | Reset=0 | PC=00000048 | Instruction=00a01263
+Time=470000 | Reset=0 | PC=0000004c | Instruction=00000013
+Time=490000 | Reset=0 | PC=00000050 | Instruction=00005263
+Time=510000 | Reset=0 | PC=00000054 | Instruction=00a04263
+Time=530000 | Reset=0 | PC=00000058 | Instruction=123452b7
+Time=550000 | Reset=0 | PC=0000005c | Instruction=008000ef
+Time=570000 | Reset=0 | PC=00000064 | Instruction=0000006f
+$finish called at time : 605 ns : File "C:/Users/sushm/OneDrive/Documents/Vivado files/RISC V/RISC V.srcs/sim_1/new/Top_testbench.v" Line 19

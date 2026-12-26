@@ -1,0 +1,17 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../RISC V.srcs/sources_1/new/Alu.v" \
+"../../../../RISC V.srcs/sources_1/new/Controlunit.v" \
+"../../../../RISC V.srcs/sources_1/new/Datamemory.v" \
+"../../../../RISC V.srcs/sources_1/new/Datapath.v" \
+"../../../../RISC V.srcs/sources_1/new/Instructionfetchunit.v" \
+"../../../../RISC V.srcs/sources_1/new/Instructionmemory.v" \
+"../../../../RISC V.srcs/sources_1/new/Registerfile.v" \
+"../../../../RISC V.srcs/sources_1/new/Topmodule.v" \
+"../../../../RISC V.srcs/sim_1/new/Top_testbench.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
